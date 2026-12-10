@@ -48,12 +48,6 @@ Each scenario involved identifying the root cause, applying corrective configura
 | `PartB.pkt` | Network troubleshooting and fault simulations |
 | `Network-Design-Report.pdf` | Full technical documentation, configurations, diagrams, and testing evidence |
 
-## How to Open
-
-1. Install [Cisco Packet Tracer](https://www.netacad.com/cisco-packet-tracer).
-2. Download the `.pkt` files from this repository.
-3. Open them using Cisco Packet Tracer.
-4. Explore the network topology, device configurations, and troubleshooting scenarios.
 
 
 ## Tools
